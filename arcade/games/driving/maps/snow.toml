@@ -1,0 +1,73 @@
+name = "snow"
+art = "snow"                    # folder under assets/driving/; sprites load from <art>/game/
+car = "car_sleigh"              # Santa's sleigh, seen from behind like the car
+backdrop = "backdrop_snow"
+backdrop_horizon = 0.47         # where the snow field meets the mountains, as a fraction of image height
+horn = "jingle"                 # a press rings sleigh bells instead of honking
+
+[colours]
+road = [176, 190, 212]          # packed icy snow
+road_alt = [166, 181, 205]      # alternating stripe groups give the feeling of speed
+lane = [236, 110, 110]          # candy red, to show on the pale road
+kerb = [226, 62, 62]            # red and white candy-cane kerbs
+kerb_alt = [250, 250, 250]
+grass = [236, 242, 250]         # snow fields on both sides
+grass_alt = [222, 231, 244]
+wall = [200, 210, 226]          # unused: this map has no sea side, but every map names every colour
+wall_alt = [186, 197, 216]
+
+[sides]
+left = "grass"
+right = "grass"
+
+[[scenery]]                     # roadside only, never on the road
+image = "scenery_gingerbread"
+side = "left"
+every = 14                      # segments between copies
+start = 3
+offset = 2.4                    # centre x in road half-widths (beyond the kerb)
+height = 1500                   # world units
+
+[[scenery]]
+image = "scenery_candy_lamp"
+side = "left"
+every = 7
+start = 0
+offset = 1.25
+height = 1300
+
+[[scenery]]
+image = "scenery_candy_lamp"
+side = "right"
+every = 7
+start = 4
+offset = 1.25
+height = 1300
+
+[[scenery]]
+image = "scenery_pine"
+side = "right"
+every = 5
+start = 2
+offset = 2.2
+height = 1700
+
+[[scenery]]
+image = "scenery_pine"
+side = "left"
+every = 9
+start = 6
+offset = 3.6
+height = 1900
+
+[[obstacles]]
+image = "obstacle_snowman"
+height = 400
+
+[[obstacles]]
+image = "obstacle_presents"
+height = 380
+
+[[obstacles]]
+image = "obstacle_penguin"
+height = 360

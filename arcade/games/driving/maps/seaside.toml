@@ -1,0 +1,88 @@
+name = "seaside"
+art = "seaside"                 # folder under assets/driving/; sprites load from <art>/game/
+car = "car_rear_b"              # the owner's pick
+backdrop = "backdrop_horizon"
+backdrop_horizon = 0.54         # where the sea meets the sky, as a fraction of image height
+
+[colours]
+road = [152, 114, 113]
+road_alt = [145, 108, 108]      # alternating stripe groups give the feeling of speed
+lane = [236, 186, 165]
+kerb = [230, 169, 141]
+kerb_alt = [232, 155, 104]
+grass = [128, 140, 52]
+grass_alt = [118, 130, 46]
+wall = [205, 150, 128]
+wall_alt = [170, 120, 106]
+
+[sides]
+left = "grass"                  # "grass": grass all the way out
+right = "sea"                   # "sea": a sea-wall strip beyond the kerb, then the backdrop's water shows
+
+[[scenery]]                     # roadside only, never on the road
+image = "scenery_cottage"
+side = "left"
+every = 14                      # segments between copies
+start = 3
+offset = 2.3                    # centre x in road half-widths (beyond the kerb)
+height = 1500                   # world units
+
+[[scenery]]
+image = "scenery_lantern_pole"
+side = "left"
+every = 7
+start = 0
+offset = 1.25
+height = 1300
+
+[[scenery]]
+image = "scenery_lantern_pole"
+side = "right"
+every = 7
+start = 4
+offset = 1.25
+height = 1300
+
+[[scenery]]                     # on land behind the cottages: the art has no rocks to stand on at sea
+image = "scenery_lighthouse"
+side = "left"
+every = 60
+start = 30
+offset = 4.2
+height = 2600
+
+[[scenery]]
+image = "scenery_palm"
+side = "left"
+every = 5
+start = 2
+offset = 1.7
+height = 1800
+
+[[scenery]]
+image = "scenery_icecream"
+side = "left"
+every = 22
+start = 11
+offset = 2.7
+height = 1500
+
+[[scenery]]                     # on the sea wall, the last dry ground on that side
+image = "scenery_umbrellas"
+side = "right"
+every = 9
+start = 6
+offset = 1.3
+height = 950
+
+[[obstacles]]
+image = "obstacle_beach_ball"
+height = 330
+
+[[obstacles]]
+image = "obstacle_sandcastle"
+height = 360
+
+[[obstacles]]
+image = "obstacle_seagull"
+height = 380

@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# Process documents (never committed)
+docs/plans/
+docs/decisions/
+docs/verification/
+docs/evidence/
+docs/solutions/
+docs/superpowers/
+docs/HANDOFF.md
+tasks/lessons/
+.superpowers/
+todos/
+
+# Local output
+screenshots/
+.DS_Store
